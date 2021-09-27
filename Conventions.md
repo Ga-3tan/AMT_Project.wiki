@@ -1,5 +1,5 @@
 **Language : English only**
-***
+
 # Git
 ## Branches
 ### Sprints
@@ -29,7 +29,6 @@ example : `add : new class method for doing stuff`
 - pull request needs some change : `TO FIX : [description of what, specify the commit(s)]`
 - pull request refused : `DENIED : [description of why]`
 
-***
 
 # Java
 - adds some javadoc to methods (at least title, params description and return description if needed)
