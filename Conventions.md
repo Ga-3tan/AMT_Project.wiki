@@ -1,4 +1,4 @@
-**Language : English only**
+This repository and its code are written only in english
 
 # Git
 ## Branches
