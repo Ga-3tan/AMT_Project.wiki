@@ -31,7 +31,13 @@ example : `add : new class method for doing stuff`
 
 
 # Java
-- adds some javadoc to methods (at least title, params description and return description if needed)
+
+## Documentation
+
+* Use of Javadoc
+
+## Code syntax
+
 - PLEASE PUTS BRACKETS AFTER THE KEYWORD : 
 ```JAVA
 if (...) { 
