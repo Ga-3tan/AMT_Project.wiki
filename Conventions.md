@@ -8,17 +8,17 @@
 `Sprint_1`
 <br />
 #### Feature Branch
-`S[id of the sprint]_FB_[short_name_of_the_Feature]`
+`S[id of the sprint]-[id of the Story, 3 numbers (fill with some 0)]_FB_[short_name_of_the_Feature]`
 ##### example : 
-`S1_fb_my_cool_Feature`
+`S1-001_FB_my_cool_Feature`
 <br />
 #### Bugfix Branch
-`S[id of the sprint]_BF_[short_name_of_the_Bug]`
+`S[id of the sprint]-[id of the Story, 3 numbers (fill with some 0)]_BF_[short_name_of_the_Bug]`
 ##### example : 
-`S1_fb_the_Bug`
+`S1-012_BF_the_Bug`
 
 ### Issues
-- title : `S[id of the sprint] : [short name of the issue]` 
+- title : `S[id of the sprint]-[id of the Story, 3 numbers (fill with some 0)] : [short name of the issue/Story]` 
 - description : as you want, be as descriptive as possible, add some example if possible
 
 ### Commits
