@@ -12,6 +12,6 @@ We are using Maven for managing the Java project. We will use this over Gradle b
 
 # Database
 
-* Couchbase
+* Couchbase : 
 We want to use a noSQL database and we will need a document oriented database. We chose Couchbase over Mongo DB because they are equivalent and we have more experience with this technology.
 
