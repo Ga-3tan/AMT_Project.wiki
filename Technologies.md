@@ -38,7 +38,7 @@ The syntax of FreeMarker is clean and readable. Anyone who understands HTML can 
 
 # Database
 
-* Couchbase : 
+## Couchbase 
 As our project is an e-commerce website, NoSQL databases offers better data flexibility, scalability, and slightly better performance (to manage large catalogs and unstructured data like user data and images).
 
 With a document database, data is simpler and easier to access as an entire product can be stored in a single document instead of storing across multiple tables.
