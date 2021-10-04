@@ -6,11 +6,29 @@ the best IDE.
 # Web application technologies
 
 * Springboot : 
-a framework for Java that allows us to easily make our web-app. It's easy to learn and is useful to make production grade web-app. It is widely used and has a really good documentation. We will also use the spring boot starter test because it's using JUnit and we are also all experienced in this technology and is good for what we are going to test.
+a framework for Java that allows us to easily make our web-app. It's easy to learn and is useful to make production grade web-app. It is widely used and has a really good documentation.
+
 * Maven : 
 We are using Maven for managing the Java project. We will use this over Gradle because all the devs have some experience in this technology.
+
 * Tomcat :
 an application server allows us to run our java webapp on a server. We use this technology because it's the most popular and fits all the needs.
+
+# Testing
+
+Spring Boot provides a number of utilities and annotations to help when testing your application. 
+
+Most developers use the `spring-boot-starter-test` “Starter”.
+
+The `spring-boot-starter-test` “Starter” (in the `test` `scope`) contains the following provided libraries:
+
+- [JUnit 4](https://junit.org/): The de-facto standard for unit testing Java applications.
+- [Spring Test](https://docs.spring.io/spring/docs/5.1.7.RELEASE/spring-framework-reference/testing.html#integration-testing) & Spring Boot Test: Utilities and integration test support for Spring Boot applications.
+
+**Unit** and **TestNG** are the most popular testing frameworks out there.
+JUnit ranked first with a presence in 62% of the projects, and TestNG was in at #20 with 6%. The [Maven repository](https://mvnrepository.com/) shows similar results with JUnit rocking the popularity charts at #1 with 42,484 uses.
+
+In terms of differences the dependency tests are missing in JUnit, but we decided that it wasn't too relevant to our project, so we opted for the technology that best fit our **Spring boot** development environment and with more documentation, so as to have as few problems as possible in the future.
 
 # Database
 
