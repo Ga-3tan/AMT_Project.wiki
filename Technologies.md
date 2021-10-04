@@ -30,6 +30,12 @@ JUnit ranked first with a presence in 62% of the projects, and TestNG was in at 
 
 In terms of differences the dependency tests are missing in JUnit, but we decided that it wasn't too relevant to our project, so we opted for the technology that best fit our **Spring boot** development environment and with more documentation, so as to have as few problems as possible in the future.
 
+# Template Engine
+
+As for the template engine we have chosen to use **FreeMarker**, this technology is fast and easy to use, moreover it has already been used in the past by some members of the group. In terms of performance it equals its competitors in the market (Thymeleaft, Mustache, ...) and is easily adaptable to any Maven project with a rich support for syntax highlighting in various IDEs.
+
+The syntax of FreeMarker is clean and readable. Anyone who understands HTML can understand FreeMarker templates. For these reasons it seemed to us the most suitable for our project.
+
 # Database
 
 * Couchbase : 
