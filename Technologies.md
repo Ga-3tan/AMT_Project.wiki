@@ -20,13 +20,13 @@ Spring Boot provides a number of utilities and annotations to help when testing 
 
 Most developers use the `spring-boot-starter-test` “Starter”.
 
-The `spring-boot-starter-test` “Starter” (in the `test` `scope`) contains the following provided libraries:
+The `spring-boot-starter-test` “Starter” contains the following provided libraries:
 
-- [JUnit 4](https://junit.org/): The de-facto standard for unit testing Java applications.
-- [Spring Test](https://docs.spring.io/spring/docs/5.1.7.RELEASE/spring-framework-reference/testing.html#integration-testing) & Spring Boot Test: Utilities and integration test support for Spring Boot applications.
+- **JUnit 4**: The de-facto standard for unit testing Java applications.
+- **Spring Test & Spring Boot Test**: Utilities and integration test support for Spring Boot applications.
 
 **Unit** and **TestNG** are the most popular testing frameworks out there.
-JUnit ranked first with a presence in 62% of the projects, and TestNG was in at #20 with 6%. The [Maven repository](https://mvnrepository.com/) shows similar results with JUnit rocking the popularity charts at #1 with 42,484 uses.
+JUnit ranked first with a presence in 62% of the projects, and TestNG was in at #20 with 6%. The Maven repository shows similar results with JUnit rocking the popularity charts at #1 with 42,484 uses.
 
 In terms of differences the dependency tests are missing in JUnit, but we decided that it wasn't too relevant to our project, so we opted for the technology that best fit our **Spring boot** development environment and with more documentation, so as to have as few problems as possible in the future.
 
