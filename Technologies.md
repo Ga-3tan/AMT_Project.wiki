@@ -39,5 +39,9 @@ The syntax of FreeMarker is clean and readable. Anyone who understands HTML can 
 # Database
 
 * Couchbase : 
-We want to use a noSQL database and we will need a document oriented database. We chose Couchbase over Mongo DB because they are equivalent and we have more experience with this technology.
+As our project is an e-commerce website, NoSQL databases offers better data flexibility, scalability, and slightly better performance (to manage large catalogs and unstructured data like user data and images).
 
+With a document database, data is simpler and easier to access as an entire product can be stored in a single document instead of storing across multiple tables.
+
+We chose Couchbase as it offers great performances, reliability, availability and scalability. It's a distributed scale-anywhere database, focusing on memory-first high-performance design, distributed ACID transactions, masterless clustering and rebalancing on a distributed cloud-to-edge architecture.
+All these features are essentials to an e-commerce website.
