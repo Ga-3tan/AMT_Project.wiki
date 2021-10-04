@@ -38,7 +38,7 @@ example : `add : new class method for doing stuff`
 
 ## Code syntax
 
-- PLEASE PUTS BRACKETS RIGHT AFTER THE KEYWORD : 
+- PLEASE PUTS THE FIRST BRACKET ON THE SAME LINE : 
 ```JAVA
 if (...) { 
    ...
