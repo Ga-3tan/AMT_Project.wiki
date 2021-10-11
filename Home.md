@@ -1,6 +1,4 @@
-# AMTech Wiki Template
-
-Welcome to the AMTech wiki !
+# Welcome to the AMTech wiki !
 
 AMTech is a website for selling softwares
 
