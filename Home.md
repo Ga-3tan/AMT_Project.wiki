@@ -2,6 +2,8 @@
 
 Welcome to the AMTech wiki !
 
+AMTech is a website for selling softwares
+
 | Topic                                                 | Description                                                  |
 | ----------------------------------------------------- | ------------------------------------------------------------ |
 | [Home](./)                                            | Home of the wiki                                             |
