@@ -32,16 +32,11 @@ In terms of differences the dependency tests are missing in JUnit, but we decide
 
 # Template Engine
 
-As for the template engine we have chosen to use **FreeMarker**, this technology is fast and easy to use, moreover it has already been used in the past by some members of the group. In terms of performance it equals its competitors in the market (Thymeleaft, Mustache, ...) and is easily adaptable to any Maven project with a rich support for syntax highlighting in various IDEs.
-
-The syntax of FreeMarker is clean and readable. Anyone who understands HTML can understand FreeMarker templates. For these reasons it seemed to us the most suitable for our project.
+As for the template engine we have chosen to use **Thymeleaft**, this technology is fast and easy to use, moreover it has already been used in the past by some members of the group. In terms of performance it equals its competitors in the market (FreeMarker, Mustache, ...) and is easily adaptable to any Maven project with a rich support for syntax highlighting in various IDEs. Moreover Thymeleaft comes out directly integrated with the spring boot framework thus having an extreme compatibility together.
 
 # Database
 
-## Couchbase 
+## MongoDB 
 As our project is an e-commerce website, NoSQL databases offers better data flexibility, scalability, and slightly better performance (to manage large catalogs and unstructured data like user data and images).
 
-With a document database, data is simpler and easier to access as an entire product can be stored in a single document instead of storing across multiple tables.
-
-We chose Couchbase as it offers great performances, reliability, availability and scalability. It's a distributed scale-anywhere database, focusing on memory-first high-performance design, distributed ACID transactions, masterless clustering and rebalancing on a distributed cloud-to-edge architecture.
-All these features are essentials to an e-commerce website.
+With a document database, data is simpler and easier to access as an entire product can be stored in a single document instead of storing across multiple tables. We chose MongoDB as it offers great performances, reliability, availability and scalability, which are all essentials to an e-commerce website.
