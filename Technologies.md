@@ -1,18 +1,20 @@
 # IDE
 
-* JetBrains IntelliJ : 
-the best IDE.
+[JetBrains IntelliJ](https://www.jetbrains.com/idea/)
 
 # Web application technologies
 
-* Springboot : 
-a framework for Java that allows us to easily make our web-app. It's easy to learn and is useful to make production grade web-app. It is widely used and has a really good documentation.
+## Springboot
 
-* Maven : 
+A framework for Java that allows us to easily make our web-app. It's "easy" to learn and is useful to make production grade web-app. It is widely used and has a really good documentation.
+
+## Maven
+
 We are using Maven for managing the Java project. We will use this over Gradle because all the devs have some experience in this technology.
 
-* Tomcat :
-an application server allows us to run our java webapp on a server. We use this technology because it's the most popular and fits all the needs.
+## Tomcat
+
+An application server allows us to run our java webapp on a server. We use this technology because it's the most popular and fits all the needs.
 
 # Testing
 
