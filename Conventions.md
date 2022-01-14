@@ -1,6 +1,7 @@
-This repository and its code are written only in english
+This repository and its code are written only in English
 
-# Git (valid only for sprint 0, then we will use git flow)
+# Git 
+> Valid only for sprint 0, then we will use git flow.
 ## Branches
 ### Sprints
 `Sprint_[id of the sprint]`
