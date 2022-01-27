@@ -1,7 +1,7 @@
 # About the Microservice
 
 The project was asked to implement its own authentication service using the Java language.
-The Authentication Service can be found at the address https://github.com/Alessandro-AP/JWTAuthentication, where you can see the functionalities in more detail (The repo also has a [Wiki](https://github.com/Alessandro-AP/JWTAuthentication/wiki)).
+The Authentication Service can be found at the address https://github.com/Alessandro-AP/JWTAuthentication, where you can see the functionalities in more detail (the repo also has a [Wiki](https://github.com/Alessandro-AP/JWTAuthentication/wiki)).
 
 # Login Sequence Diagram
 
