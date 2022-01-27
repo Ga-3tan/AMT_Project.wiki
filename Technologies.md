@@ -10,7 +10,7 @@
 
 Since the project required the use of the Java language, [Spring Boot](https://spring.io/projects/spring-boot) framework seemed more appropriate.
 
-It's a framework for Java that allows us to easily make our web-app. It's "easy" to learn and is useful to make production grade web-app. It is widely used and has a really good documentation.
+It's a framework for Java that allows us to easily make our web-app. It's "easy" to learn and is useful to make production grade web-app. It is widely used and has a really good documentation. Other frameworks of the same family are also used, such as Spring Cloud and Spring Security.
 
 
 
