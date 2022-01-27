@@ -1,9 +1,8 @@
-# Technologies
-## Intellij  <img src="images/technologies/intellij.png" width=50 /> 
+ <img src="images/technologies/intellij.png" width=280 /> 
 
 [JetBrains IntelliJ](https://www.jetbrains.com/idea/)   has been chosen as the IDE for the project because it was free and known to all the team members. It also allows easy management of the git repository, configuration of the environment and the possibility of customizing the IDE style.
 
-## <img src="images/technologies/spring_boot.png" width=200 />
+ <img src="images/technologies/spring_boot.png" width=200 />
 
 Since the project required the use of the Java language, [Spring Boot](https://spring.io/projects/spring-boot) framework seemed more appropriate.
 
