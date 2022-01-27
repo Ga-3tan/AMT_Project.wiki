@@ -3,10 +3,12 @@
 ![](images/architecture/ArchitectureDiagram.jpg)
 
 > Project structure containing the network infrastructure and the internal structure of the AWS machine (Application Server).
+>
+> The details of the authentication service seen in the diagram can be found here : https://github.com/Alessandro-AP/JWTAuthentication
 
 The application  has been designed following the principles of architectural patter **Model-View-Controller (MVC)**. Currently, the project is served on an AWS server within a private network managed by the Scrum Master, to connect to the machine you need to connect via SSH to the public address of the DMZ and forwarding of port **8080** of the server **10.0.1.11**, then the site will be accessible at the address `localhost:YOUR_PORT`. 
 
-> Attention the details of the authentication service seen in the diagram can be found here : https://github.com/Alessandro-AP/JWTAuthentication
+> To perform these manipulations you need to know the SSH private keys, you can request them by contacting the [team](https://github.com/Ga-3tan/AMT_Project/wiki/Team).
 
 
 
