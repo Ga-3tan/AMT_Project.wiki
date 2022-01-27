@@ -1,12 +1,10 @@
 <img src="images/home/logo.png" width=250 />
 
-## What Is AMTech?
+## What Is AMTech ?
 
-AMTech is an e-commerce website selling high-tech consumer products.
+AMTech is an e-commerce website selling high-tech consumer products, from laptops, tablets, and monitors to printers, headphones, and speakers. Shoppers can browse and "buy" a wide variety of electronics through the company’s extensive but easy-to-navigate e-commerce website.
 
-From laptops, tablets, and monitors to printers, headphones, and speakers, shoppers can browse and "buy" a wide variety of electronics on the company’s extensive but easy-to-navigate ecommerce site.
+## What Is AMTech For ?
 
-## What Is AMTech For?
-
-AMTech was developed in the context of the school course in the subject AMT (Multitier architecture). The goal of the project was to realise an e-commerce website in the Java language.
+AMTech was developed in the context of a school project, whose subject was Multi-Tier Applications. The goal of the project was to realize an e-commerce website using the Java language (Java EE).
 
