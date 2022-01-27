@@ -1,5 +1,5 @@
 # Language
-This repository and its code are written only in English
+This repository and its code are written in English only.
 
 # Git 
 
