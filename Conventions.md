@@ -18,3 +18,6 @@ if (...) {
 - `nameOfTestsShouldBeInCamelCaseAndVeryDescriptive() { ... }`
 
 Otherwise, use [Java best naming convention practices](https://www.oracle.com/java/technologies/javase/codeconventions-namingconventions.html).
+
+## Code format
+We use the default code formatting of IntelliJ IDEA.
