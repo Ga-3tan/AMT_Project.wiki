@@ -1,4 +1,4 @@
-<img src="images\home\logo.png" width=250 />
+<img src="images/home/logo.png" width=250 />
 
 ## What Is AMTech?
 
