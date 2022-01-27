@@ -23,15 +23,15 @@ For the serving of our application we have chosen to use [Tomcat](https://tomcat
 ##  <img src=".\images\technologies\mongo.png" width=200 />
 As our project is an e-commerce website, NoSQL databases offers better data flexibility, scalability, and slightly better performance (to manage large catalogs and unstructured data like user data and images).
 
-With a document database, data is simpler and easier to access as an entire product can be stored in a single document instead of storing across multiple tables. We chose MongoDB as it offers great performances, reliability, availability and scalability, which are all essentials to an e-commerce website.
+With a document database, data is simpler and easier to access as an entire product can be stored in a single document instead of storing across multiple tables. We chose [MongoDB](https://www.mongodb.com/) as it offers great performances, reliability, availability and scalability, which are all essentials to an e-commerce website.
 
 
 # Template Engine <img src=".\images\technologies\thymeleaf.png" width=150 />
 
-As for the template engine we have chosen to use **Thymeleaft**, this technology is fast and easy to use, moreover it has already been used in the past by some members of the group. In terms of performance it equals its competitors in the market (FreeMarker, Mustache, ...) and is easily adaptable to any Maven project with a rich support for syntax highlighting in various IDEs. Moreover Thymeleaft comes out directly integrated with the spring boot framework thus having an extreme compatibility together.
+As for the template engine we have chosen to use [Thymeleaf](https://www.thymeleaf.org/), this technology is fast and easy to use, moreover it has already been used in the past by some members of the group. In terms of performance it equals its competitors in the market (FreeMarker, Mustache, ...) and is easily adaptable to any Maven project with a rich support for syntax highlighting in various IDEs. Moreover Thymeleaft comes out directly integrated with the spring boot framework thus having an extreme compatibility together.
 
 
-# Testing
+# Testing <img src=".\images\technologies\testing.png" width=100 />
 
 Spring Boot provides a number of utilities and annotations to help when testing your application. 
 
@@ -39,11 +39,10 @@ Most developers use the `spring-boot-starter-test` “Starter”.
 
 The `spring-boot-starter-test` “Starter” contains the following provided libraries:
 
-- **JUnit 4**: The de-facto standard for unit testing Java applications.
+- [JUnit 4](https://junit.org/junit4/): The de-facto standard for unit testing Java applications.
 - **Spring Test & Spring Boot Test**: Utilities and integration test support for Spring Boot applications.
 
 **Unit** and **TestNG** are the most popular testing frameworks out there.
 JUnit ranked first with a presence in 62% of the projects, and TestNG was in at #20 with 6%. The Maven repository shows similar results with JUnit rocking the popularity charts at #1 with 42,484 uses.
 
 In terms of differences the dependency tests are missing in JUnit, but we decided that it wasn't too relevant to our project, so we opted for the technology that best fit our **Spring boot** development environment and with more documentation, so as to have as few problems as possible in the future.
-
