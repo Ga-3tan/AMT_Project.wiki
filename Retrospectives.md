@@ -1,49 +1,68 @@
-# Restrospective 22.10.2021 - Sprint 0
+# Restrospective 28.01.2022 - Final Report
 
 ## To Keep
-Good communication, a lot of discussion for implementation/technical
+The team works well together, there have been many discussions regarding development choices, techniques and best practices. 
+There were no major delays or major failures in the system developed. 
 
-No major delay on any big aspect of the project
+**Communication tools :**
 
-Communication tools :
 - Discord
 
-Scrum tools : 
+**Scrum tools :** 
+
 - IceScrum
 
-Dev frameowrks and implementation of them :
-- Springboot
-- Freemarker
+**Dev frameworks** and implementation of them :
+
+- Spring Boot
+- Spring Security
+- Thymeleaf
+- LoomBook
 - JUnit
 - Tomcat
 - Github actions CI
 
-we will keep the webapp template
+**Environment Docker**
+Docker helped us a lot in the deployment phase of the microservice, the aws machine we were working on had a lot of constrains with denied permissions and required authorizations. Docker allowed us to avoid all these problems and save a lot of time. In a second project we will start directly with this tool.
 
 ## Reworks
 Couchbase is deployed on the server but is not working properly :
-- technical limitaion (can't access to different collections, no clear ressources/documentation to help with that)
-- complicated/incomplete documentation
-- time consuming
 
-Workaround : switch to mongoDB or alternative
+- Technical limitation (can't access to different collections, no clear resources/documentation to help with that)
+- Complicated/incomplete documentation
+- Time consuming
 
-The current Continuous Deployement is not working and needs more time to troubleshoot :
-- waiting for the help of the scrum master
-- complicated infrastructure and low experience with CD
+**Workaround** : switch to mongoDB or alternative
 
-Workaround : none at the moment
+The current Continuous Deployment is not working and needs more time to troubleshoot :
+- Waiting for the help of the scrum master
+- Complicated infrastructure and low experience with CD
 
-Lack of documentation :
-- technology choice in the wiki
-- readme partially incomplete
+**Workaround** : has been judged non-essential for the moment, deployment is done manually
 
-Workaround : rework the documentation
+Lack of documentation and diagrams:
+- Technology choice in the wiki
+- Readme partially incomplete
+- Any diagram
+
+**Workaround** : All these elements were carefully revisited and completed.
 
 Lack of stand-up meeting :
-- we need to know more about who did what at the beginning of each working session
-- write a log (trying)
+- We need to know more about who did what at the beginning of each working session
+- Write a log 
 
-Workaround : do a stand-up meeting at the beginning of the working session
+**Workaround** : Try to be present and  do a stand-up meeting at the beginning of the working session
 
-Need to use Gitflow in the next sprint
+Git old convention :
+
+- Slow and cumbersome methodology
+- Branches have to be named using a convention, which is often impractical for the programmer.
+
+**Workaround**: We switched to using GitFlow to automate this process
+
+Project security with Spring Security
+- Complex and difficult to implement
+
+- You can easily get lost in it
+
+**Workaround**: Starting from a simple but functional base security, add more functionality slowly to this base.
