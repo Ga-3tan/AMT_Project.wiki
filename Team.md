@@ -6,7 +6,7 @@
 | Developer | Daniel Sciarra     | daniel.sciarra@heig-vd.ch     |
 | Developer | Gaétan Zwick       | gaetan.zwick@heig-vd.ch       |
 | Developer | Marco Marziero     | marco.maziero@heig-vd.ch      |
-| Developer | Anh Mai Hoan       | hoanganh.mai@heig-vd.ch       |
+| Developer | Hoang Anh Mai      | hoanganh.mai@heig-vd.ch       |
 | Assistant & reviewer | Daniel Palumbo  |  					 |
 | Assistant & reviewer | Didier Page     | 						 |
 | Scrum Master | Nicolas Glassey         |    					 |
