@@ -11,11 +11,6 @@ Here you can have an overview of our entities in the MongoDB database :
 
 [[https://github.com/Ga-3tan/AMT_Project/blob/develop/diagrams/AMTECH_DB_Models_UML.png|alt=db models class diagram]]
 
-## Spring Security class diagram
-Here you can have an overview of how spring security works :
-
-[[https://github.com/Ga-3tan/AMT_Project/blob/develop/diagrams/AMTECH_Security_UML.png|alt=spring security class diagram]]
-
 ## Controllers-Services class diagram
 Here you can have an overview of the relations between our controllers and our services for our models :
 

@@ -6,5 +6,6 @@
 | [Conventions](./Conventions)                    | List of naming and coding conventions             |
 | [Technologies](./Technologies)                  | List of all the technologies used in the project  |
 | [Business Logic](./Authentication-microservice) | Business logic documentation                      |
+| [Security](./Security) | Security and Authentication                      |
 | [Authentication microservice](./BusinessLogic)  | Authentication microservice documentation         |
 | [Retrospectives](./Retrospectives)                                | Lessons learned |
