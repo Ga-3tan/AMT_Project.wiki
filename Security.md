@@ -23,9 +23,7 @@ The diagram shows the main classes and their interactions.
 
 **WebSecurityConfig :** This is the **heart** of spring security, where everything is managed. It takes care of defining rules for our HTTP endpoints, defining the `Authentication Manager` and `Authentication Provider`, and defining the **Filter** for the **FilterChain**.
 
- 
-
 ## Security of secrets
 
-In our project, all the secrets relating to communication with S3 and the microservice are placed in an `.env` file.
+In our project, all the secrets relating to the configuration of the S3 and the authentication microservice are placed in the system environment variables or in the environment variables of our IDE (IntelliJ).
 

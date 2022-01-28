@@ -25,3 +25,5 @@ Our architecture contains two environments:
   - **MongoDB** : Database that contains the business logic data, this container talks directly with the web app for the necessary queries. The service runs on port: 27017.
   - **Microservice** : Contains the authentication microservice. The service runs on port: 8084.
   - **MySQL**  : Database containing user data. The service runs on port: 3306.
+
+We use Amazon Simple Storage Service (Amazon S3) to manage our products images. For now, we configured our S3 bucket as a public bucket, but we are aware that this is not an optimal solution. If time allows, we will switch it to private and adapt the configuration and/or change the authorization access rules of the bucket.

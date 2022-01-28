@@ -33,11 +33,14 @@ With a document database, data is simpler and easier to access as an entire prod
 
 
 
+##  <img src="images/technologies/s3.png" width=250 />
+
+For our images management system, we used Amazon Simple Storage Service (Amazon S3). It is an object storage service offering industry-leading scalability, data availability, security, and performance. 
+We used this service as it suits our needs perfectly and is simple to set up and use.
+
 # Template Engine <img src="images/technologies/thymeleaf.png" width=150 />
 
 As for the template engine we have chosen to use [Thymeleaf](https://www.thymeleaf.org/), this technology is fast and easy to use, moreover it has already been used in the past by some members of the group. In terms of performance it equals its competitors in the market (FreeMarker, Mustache, ...) and is easily adaptable to any Maven project with a rich support for syntax highlighting in various IDEs. Moreover Thymeleaft comes out directly integrated with the spring boot framework thus having an extreme compatibility together.
-
-
 
 # Testing <img src="images/technologies/testing.png" width=100 />
 
