@@ -7,7 +7,7 @@ Here you can have an overview of our model entities :
 [[https://github.com/Ga-3tan/AMT_Project/blob/develop/diagrams/AMTECH_Models_UML.png|alt=models class diagram]]
 
 ## Database class diagram
-Here you can have an overview of our entities in the database :
+Here you can have an overview of our entities in the MongoDB database :
 
 [[https://github.com/Ga-3tan/AMT_Project/blob/develop/diagrams/AMTECH_DB_Models_UML.png|alt=db models class diagram]]
 
