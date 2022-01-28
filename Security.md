@@ -21,7 +21,7 @@ The diagram shows the main classes and their interactions.
 
 **LeaftConfig :** This is a configuration class for **Thymeleaf extra security** and is used to be able to use methods relating to authentication inside views.
 
-**WebSecurityConfig: **This is the **heart** of spring security, where everything is managed. It takes care of defining rules for our HTTP endpoints, defining the `Authentication Manager` and `Authentication Provider`, and defining the **Filter** for the **FilterChain**.
+**WebSecurityConfig :** This is the **heart** of spring security, where everything is managed. It takes care of defining rules for our HTTP endpoints, defining the `Authentication Manager` and `Authentication Provider`, and defining the **Filter** for the **FilterChain**.
 
  
 
