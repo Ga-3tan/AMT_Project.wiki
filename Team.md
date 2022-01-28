@@ -15,7 +15,7 @@
 
 | Meeting | Time                   | Purpose            |
 |--------|------------------------|--------------------|
-| Monday | 9:15am to 12:00am IST  | Review/Development |
-| Friday | 14:55pm to 17:20pm IST | Development        |
+| Monday | 9:15am to 12:00 am   | Review/Development |
+| Friday | 14:55pm to 17:20 pm  | Development        |
 
 
