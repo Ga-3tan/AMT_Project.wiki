@@ -22,7 +22,7 @@ There were no major delays or major failures in the system developed.
 - Tomcat
 - Github actions CI
 
-**Environment Docker**
+**Environment Docker**<br>
 Docker helped us a lot in the deployment phase of the microservice, the aws machine we were working on had a lot of constrains with denied permissions and required authorizations. Docker allowed us to avoid all these problems and save a lot of time. In a second project we will start directly with this tool.
 
 ## Reworks
